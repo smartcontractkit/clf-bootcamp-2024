@@ -34,8 +34,7 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@1f0c5cde4bc74cd7e1254d0cb4de8d49e9068c7d # v4
-        with:
-          enablement: true
+
 
       - name: Build book
         working-directory: ./book
