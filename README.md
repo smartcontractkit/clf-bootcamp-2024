@@ -12,7 +12,3 @@ The source lives in `book/` and builds with [mdBook](https://rust-lang.github.io
 cd book
 mdbook serve
 ```
-
-## Authoring guidance
-
-The full authoring guidance doc is [here](https://docs.google.com/document/d/1yx-tTYAr4rXyi30ByztcKImOuX-wNVKSOEDShDJr9D8/edit).
